@@ -114,5 +114,5 @@ Output:
 
 - **Website**: [https://ampa.space](https://ampa.space)
 - **Legal & Compliance**: [Privacy Policy](https://ampa.space/privacy) | [Terms of Service](https://ampa.space/terms)
-- **Founder & CEO**: Truc Tran ([[redacted-email]](mailto:[redacted-email]))
+- **Contact**: [GitHub Issues](https://github.com/trucuit/ampa/issues)
 - **GitHub**: [https://github.com/trucuit/ampa](https://github.com/trucuit/ampa)
